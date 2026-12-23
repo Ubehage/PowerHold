@@ -1,4 +1,4 @@
-# PowerHold (1.0.0)
+# PowerHold (1.0.1)
 
 A small, **portable** tool for Windows that keeps the PC awake and the display on during long stress runs, so a test is never cut short because Windows went to sleep.  
 PowerHold also shows what Windows would otherwise do next, and when: sleep, turn the display off or start the screensaver.
@@ -89,6 +89,9 @@ PowerHold.exe /hold /display /minutes:60 /min /exit
 ---
 
 ## Recent changes
+
+(1.0.1):
+- Keeps Windows' common controls library loaded until PowerHold has closed, so that closing cannot crash it.
 
 (1.0.0):
 - First release.
